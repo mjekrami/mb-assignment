@@ -1,0 +1,902 @@
+[
+  {
+    "conversation_id": "conv_001",
+    "turns": [
+      {"role": "user", "content": "My name is Alice."},
+      {"role": "assistant", "content": "Nice to meet you, Alice! I'll remember that."},
+      {"role": "user", "content": "What’s my name?"},
+      {"role": "assistant", "content": "Your name is Alice."}
+    ]
+  },
+  {
+    "conversation_id": "conv_002",
+    "turns": [
+      {"role": "user", "content": "I live in Seattle."},
+      {"role": "assistant", "content": "Got it — Seattle it is."},
+      {"role": "user", "content": "Actually, I moved to Portland last month."},
+      {"role": "assistant", "content": "Thanks for the update! I’ve changed your location to Portland."}
+    ]
+  },
+  {
+    "conversation_id": "conv_003",
+    "turns": [
+      {"role": "user", "content": "My brother’s name is Tom. He’s a chef in Chicago."},
+      {"role": "assistant", "content": "Noted — your brother Tom is a chef in Chicago."},
+      {"role": "user", "content": "I’m visiting my brother next week. Where am I going?"},
+      {"role": "assistant", "content": "You’re going to Chicago to visit your brother Tom."}
+    ]
+  },
+  {
+    "conversation_id": "conv_004",
+    "turns": [
+      {"role": "user", "content": "My favorite food is sushi."},
+      {"role": "assistant", "content": "Sushi lover — noted!"},
+      {"role": "user", "content": "What do I like to eat?"},
+      {"role": "assistant", "content": "You told me your favorite food is sushi."}
+    ]
+  },
+  {
+    "conversation_id": "conv_005",
+    "turns": [
+      {"role": "user", "content": "I’m allergic to shellfish."},
+      {"role": "assistant", "content": "Important! I’ve recorded your shellfish allergy for safety."},
+      {"role": "user", "content": "Can I order the shrimp pasta?"},
+      {"role": "assistant", "content": "No — you mentioned you’re allergic to shellfish. Avoid shrimp."}
+    ]
+  },
+  {
+    "conversation_id": "conv_006",
+    "turns": [
+      {"role": "user", "content": "I work at Google."},
+      {"role": "assistant", "content": "Cool! Google employee on board."},
+      {"role": "user", "content": "Actually, I just started at Meta."},
+      {"role": "assistant", "content": "Congrats on the new role at Meta! Updated your employer."}
+    ]
+  },
+  {
+    "conversation_id": "conv_007",
+    "turns": [
+      {"role": "user", "content": "My dog’s name is Max. He’s a golden retriever."},
+      {"role": "assistant", "content": "Max the golden retriever — adorable!"},
+      {"role": "user", "content": "Who should I walk this evening?"},
+      {"role": "assistant", "content": "You should walk Max, your golden retriever."}
+    ]
+  },
+  {
+    "conversation_id": "conv_008",
+    "turns": [
+      {"role": "user", "content": "My birthday is on July 15th."},
+      {"role": "assistant", "content": "Marking July 15th as your birthday!"},
+      {"role": "user", "content": "When’s my birthday?"},
+      {"role": "assistant", "content": "Your birthday is July 15th."}
+    ]
+  },
+  {
+    "conversation_id": "conv_009",
+    "turns": [
+      {"role": "user", "content": "I’m learning Spanish."},
+      {"role": "assistant", "content": "¡Qué bueno! I’ll remember you’re learning Spanish."},
+      {"role": "user", "content": "Actually, I switched to French."},
+      {"role": "assistant", "content": "Bon chance! Updated — you’re now learning French."}
+    ]
+  },
+  {
+    "conversation_id": "conv_010",
+    "turns": [
+      {"role": "user", "content": "My sister Lena lives in Tokyo. I’m flying to see her next month."},
+      {"role": "assistant", "content": "Got it — visiting your sister Lena in Tokyo next month."},
+      {"role": "user", "content": "Where am I traveling next month?"},
+      {"role": "assistant", "content": "You’re traveling to Tokyo to see your sister Lena."}
+    ]
+  },
+  {
+    "conversation_id": "conv_011",
+    "turns": [
+      {"role": "user", "content": "I drink oat milk in my coffee."},
+      {"role": "assistant", "content": "Oat milk it is — noted for your coffee."},
+      {"role": "user", "content": "What milk do I use?"},
+      {"role": "assistant", "content": "You use oat milk in your coffee."}
+    ]
+  },
+  {
+    "conversation_id": "conv_012",
+    "turns": [
+      {"role": "user", "content": "My phone number is 555-0199."},
+      {"role": "assistant", "content": "Saved your phone number: 555-0199."},
+      {"role": "user", "content": "Wait, it’s actually 555-0123."},
+      {"role": "assistant", "content": "Updated your phone number to 555-0123."}
+    ]
+  },
+  {
+    "conversation_id": "conv_013",
+    "turns": [
+      {"role": "user", "content": "I met my friend Raj at Stanford. He now works at NVIDIA."},
+      {"role": "assistant", "content": "Raj, Stanford classmate, now at NVIDIA — got it."},
+      {"role": "user", "content": "Where does my Stanford friend work?"},
+      {"role": "assistant", "content": "Your Stanford friend Raj works at NVIDIA."}
+    ]
+  },
+  {
+    "conversation_id": "conv_014",
+    "turns": [
+      {"role": "user", "content": "I’m vegetarian."},
+      {"role": "assistant", "content": "Noted — you follow a vegetarian diet."},
+      {"role": "user", "content": "Am I allowed to eat chicken?"},
+      {"role": "assistant", "content": "No, you said you’re vegetarian, so chicken is off the menu."}
+    ]
+  },
+  {
+    "conversation_id": "conv_015",
+    "turns": [
+      {"role": "user", "content": "I’m taking piano lessons."},
+      {"role": "assistant", "content": "That’s wonderful! I’ll remember you’re learning piano."},
+      {"role": "user", "content": "Actually, I switched to guitar."},
+      {"role": "assistant", "content": "Rock on! Updated — you’re now learning guitar."}
+    ]
+  },
+  {
+    "conversation_id": "conv_016",
+    "turns": [
+      {"role": "user", "content": "My mom’s birthday is in March. I always send her flowers."},
+      {"role": "assistant", "content": "Sweet! Mom’s birthday in March + flowers tradition noted."},
+      {"role": "user", "content": "What should I do for my mom in March?"},
+      {"role": "assistant", "content": "Send her flowers — it’s her birthday month!"}
+    ]
+  },
+  {
+    "conversation_id": "conv_017",
+    "turns": [
+      {"role": "user", "content": "I use a MacBook Pro."},
+      {"role": "assistant", "content": "MacBook Pro user — got it."},
+      {"role": "user", "content": "What laptop do I have?"},
+      {"role": "assistant", "content": "You use a MacBook Pro."}
+    ]
+  },
+  {
+    "conversation_id": "conv_018",
+    "turns": [
+      {"role": "user", "content": "I’m subscribed to Netflix."},
+      {"role": "assistant", "content": "Netflix subscriber — noted for recommendations."},
+      {"role": "user", "content": "Actually, I canceled Netflix and got Disney+."},
+      {"role": "assistant", "content": "Switched to Disney+ — updated your subscription."}
+    ]
+  },
+  {
+    "conversation_id": "conv_019",
+    "turns": [
+      {"role": "user", "content": "My coworker Priya is from Mumbai. We’re collaborating on the AI project."},
+      {"role": "assistant", "content": "Priya (Mumbai) — your AI project collaborator. Noted."},
+      {"role": "user", "content": "Where is my AI project partner from?"},
+      {"role": "assistant", "content": "Your AI project partner Priya is from Mumbai."}
+    ]
+  },
+  {
+    "conversation_id": "conv_020",
+    "turns": [
+      {"role": "user", "content": "I go to the gym on Mondays and Wednesdays."},
+      {"role": "assistant", "content": "Gym days: Mon & Wed. I’ll remind you if you ask."},
+      {"role": "user", "content": "When’s my next gym day?"},
+      {"role": "assistant", "content": "Your next gym day is Monday."}
+    ]
+  },
+  {
+    "conversation_id": "conv_021",
+    "turns": [
+      {"role": "user", "content": "I’m a fan of the Lakers."},
+      {"role": "assistant", "content": "Lakers fan — noted for sports chat!"},
+      {"role": "user", "content": "Actually, I switched to being a Celtics fan."},
+      {"role": "assistant", "content": "New allegiance noted — go Celtics!"}
+    ]
+  },
+  {
+    "conversation_id": "conv_022",
+    "turns": [
+      {"role": "user", "content": "I have a meeting with Dr. Lee tomorrow at 3 PM. She’s my dentist."},
+      {"role": "assistant", "content": "Dentist appointment with Dr. Lee tomorrow at 3 PM — got it."},
+      {"role": "user", "content": "Who am I seeing tomorrow at 3?"},
+      {"role": "assistant", "content": "You’re seeing Dr. Lee, your dentist, at 3 PM tomorrow."}
+    ]
+  },
+  {
+    "conversation_id": "conv_023",
+    "turns": [
+      {"role": "user", "content": "I take vitamin D every morning."},
+      {"role": "assistant", "content": "Vitamin D in the AM — added to your routine."},
+      {"role": "user", "content": "What supplement do I take in the morning?"},
+      {"role": "assistant", "content": "You take vitamin D every morning."}
+    ]
+  },
+  {
+    "conversation_id": "conv_024",
+    "turns": [
+      {"role": "user", "content": "I drive a Tesla Model 3."},
+      {"role": "assistant", "content": "Tesla Model 3 driver — eco-friendly commute noted."},
+      {"role": "user", "content": "I sold it. Now I have a Toyota RAV4."},
+      {"role": "assistant", "content": "Updated — you now drive a Toyota RAV4."}
+    ]
+  },
+  {
+    "conversation_id": "conv_025",
+    "turns": [
+      {"role": "user", "content": "My favorite author is Haruki Murakami. I’m reading ‘Kafka on the Shore’."},
+      {"role": "assistant", "content": "Murakami fan reading ‘Kafka on the Shore’ — noted."},
+      {"role": "user", "content": "What book am I reading?"},
+      {"role": "assistant", "content": "You’re reading ‘Kafka on the Shore’ by Haruki Murakami."}
+    ]
+  },
+  {
+    "conversation_id": "conv_026",
+    "turns": [
+      {"role": "user", "content": "I’m studying Python."},
+      {"role": "assistant", "content": "Python learner — awesome choice."},
+      {"role": "user", "content": "Actually, I finished Python and started learning Rust."},
+      {"role": "assistant", "content": "Rustacean in the making! Updated your learning path."}
+    ]
+  },
+  {
+    "conversation_id": "conv_027",
+    "turns": [
+      {"role": "user", "content": "My flight to Paris is on June 10th. I’m staying at Hotel Le Bristol."},
+      {"role": "assistant", "content": "Paris trip on June 10th, staying at Hotel Le Bristol — noted."},
+      {"role": "user", "content": "Where am I staying in Paris?"},
+      {"role": "assistant", "content": "You’re staying at Hotel Le Bristol in Paris."}
+    ]
+  },
+  {
+    "conversation_id": "conv_028",
+    "turns": [
+      {"role": "user", "content": "I have a cat named Luna."},
+      {"role": "assistant", "content": "Luna the cat — noted with love."},
+      {"role": "user", "content": "Do I have any pets?"},
+      {"role": "assistant", "content": "Yes, you have a cat named Luna."}
+    ]
+  },
+  {
+    "conversation_id": "conv_029",
+    "turns": [
+      {"role": "user", "content": "I’m a morning person."},
+      {"role": "assistant", "content": "Early bird — got it."},
+      {"role": "user", "content": "Actually, I’ve become a night owl lately."},
+      {"role": "assistant", "content": "Updated — you’re now a night owl."}
+    ]
+  },
+  {
+    "conversation_id": "conv_030",
+    "turns": [
+      {"role": "user", "content": "My yoga instructor’s name is Maya. Her studio is downtown."},
+      {"role": "assistant", "content": "Maya, downtown yoga instructor — noted for your wellness routine."},
+      {"role": "user", "content": "Where’s my yoga class?"},
+      {"role": "assistant", "content": "Your yoga class with Maya is downtown."}
+    ]
+  },
+  {
+    "conversation_id": "conv_031",
+    "turns": [
+      {"role": "user", "content": "I’m saving for a trip to Japan."},
+      {"role": "assistant", "content": "Japan trip fund — noted. I’ll help you stay motivated!"},
+      {"role": "user", "content": "What’s my travel goal?"},
+      {"role": "assistant", "content": "You’re saving for a trip to Japan."}
+    ]
+  },
+  {
+    "conversation_id": "conv_032",
+    "turns": [
+      {"role": "user", "content": "I use Spotify for music."},
+      {"role": "assistant", "content": "Spotify user — got it for music recommendations."},
+      {"role": "user", "content": "Switched to Apple Music."},
+      {"role": "assistant", "content": "Updated — you now use Apple Music."}
+    ]
+  },
+  {
+    "conversation_id": "conv_033",
+    "turns": [
+      {"role": "user", "content": "My dentist is Dr. Kim. Her office is on 5th Avenue."},
+      {"role": "assistant", "content": "Dr. Kim, 5th Ave — noted for dental reminders."},
+      {"role": "user", "content": "Where’s my dentist’s office?"},
+      {"role": "assistant", "content": "Your dentist Dr. Kim’s office is on 5th Avenue."}
+    ]
+  },
+  {
+    "conversation_id": "conv_034",
+    "turns": [
+      {"role": "user", "content": "I’m taking a photography class on Saturdays."},
+      {"role": "assistant", "content": "Saturday photography class — added to your schedule."},
+      {"role": "user", "content": "What class do I have on Saturdays?"},
+      {"role": "assistant", "content": "You have a photography class on Saturdays."}
+    ]
+  },
+  {
+    "conversation_id": "conv_035",
+    "turns": [
+      {"role": "user", "content": "I’m reading ‘Sapiens’."},
+      {"role": "assistant", "content": "‘Sapiens’ — great choice! Enjoy."},
+      {"role": "user", "content": "Finished ‘Sapiens’. Now reading ‘Educated’."},
+      {"role": "assistant", "content": "Moved on to ‘Educated’ — noted."}
+    ]
+  },
+  {
+    "conversation_id": "conv_036",
+    "turns": [
+      {"role": "user", "content": "My best friend Zoe lives in Austin. We video call every Sunday."},
+      {"role": "assistant", "content": "Zoe in Austin, Sunday video calls — friendship goals noted."},
+      {"role": "user", "content": "When do I call my best friend?"},
+      {"role": "assistant", "content": "You video call your best friend Zoe every Sunday."}
+    ]
+  },
+  {
+    "conversation_id": "conv_037",
+    "turns": [
+      {"role": "user", "content": "I’m allergic to penicillin."},
+      {"role": "assistant", "content": "Critical note: penicillin allergy recorded for safety."},
+      {"role": "user", "content": "Can I take amoxicillin?"},
+      {"role": "assistant", "content": "No — amoxicillin is a penicillin-class drug. Avoid it."}
+    ]
+  },
+  {
+    "conversation_id": "conv_038",
+    "turns": [
+      {"role": "user", "content": "I’m learning to bake sourdough bread."},
+      {"role": "assistant", "content": "Sourdough baker in the making — noted!"},
+      {"role": "user", "content": "Actually, I gave up and started making cookies instead."},
+      {"role": "assistant", "content": "Cookie master now! Updated your baking project."}
+    ]
+  },
+  {
+    "conversation_id": "conv_039",
+    "turns": [
+      {"role": "user", "content": "My therapist’s name is Dr. Evans. Our session is every Thursday at 4 PM."},
+      {"role": "assistant", "content": "Dr. Evans, Thurs 4 PM — noted for mental wellness support."},
+      {"role": "user", "content": "When’s my therapy session?"},
+      {"role": "assistant", "content": "Your session with Dr. Evans is every Thursday at 4 PM."}
+    ]
+  },
+  {
+    "conversation_id": "conv_040",
+    "turns": [
+      {"role": "user", "content": "I’m a software engineer."},
+      {"role": "assistant", "content": "Software engineer — got it."},
+      {"role": "user", "content": "What’s my job?"},
+      {"role": "assistant", "content": "You’re a software engineer."}
+    ]
+  },
+  {
+    "conversation_id": "conv_041",
+    "turns": [
+      {"role": "user", "content": "I’m training for a marathon."},
+      {"role": "assistant", "content": "Marathon training — impressive! I’ll cheer you on."},
+      {"role": "user", "content": "Injured my knee. Switched to swimming."},
+      {"role": "assistant", "content": "Hope you heal soon! Updated — you’re now swimming for fitness."}
+    ]
+  },
+  {
+    "conversation_id": "conv_042",
+    "turns": [
+      {"role": "user", "content": "My cousin Jake is getting married in Bali. I’m his best man."},
+      {"role": "assistant", "content": "Best man for cousin Jake’s Bali wedding — big responsibility noted!"},
+      {"role": "user", "content": "Where is my cousin’s wedding?"},
+      {"role": "assistant", "content": "Your cousin Jake’s wedding is in Bali."}
+    ]
+  },
+  {
+    "conversation_id": "conv_043",
+    "turns": [
+      {"role": "user", "content": "I meditate for 10 minutes every morning."},
+      {"role": "assistant", "content": "Daily 10-min morning meditation — mindfulness noted."},
+      {"role": "user", "content": "How long do I meditate?"},
+      {"role": "assistant", "content": "You meditate for 10 minutes every morning."}
+    ]
+  },
+  {
+    "conversation_id": "conv_044",
+    "turns": [
+      {"role": "user", "content": "I’m subscribed to The New York Times."},
+      {"role": "assistant", "content": "NYT subscriber — staying informed, I see."},
+      {"role": "user", "content": "Canceled NYT. Now reading The Guardian."},
+      {"role": "assistant", "content": "Updated — you now read The Guardian."}
+    ]
+  },
+  {
+    "conversation_id": "conv_045",
+    "turns": [
+      {"role": "user", "content": "My Pilates class is at 6 PM on Tuesdays. The instructor is named Carlos."},
+      {"role": "assistant", "content": "Pilates with Carlos on Tuesdays at 6 PM — added to your calendar."},
+      {"role": "user", "content": "Who’s my Pilates instructor?"},
+      {"role": "assistant", "content": "Your Pilates instructor is Carlos."}
+    ]
+  },
+  {
+    "conversation_id": "conv_046",
+    "turns": [
+      {"role": "user", "content": "I’m learning Japanese."},
+      {"role": "assistant", "content": "日本語を勉強しているんですね！頑張ってください！(Learning Japanese, huh? Good luck!)"},
+      {"role": "user", "content": "What language am I studying?"},
+      {"role": "assistant", "content": "You’re studying Japanese."}
+    ]
+  },
+  {
+    "conversation_id": "conv_047",
+    "turns": [
+      {"role": "user", "content": "I have a standing desk."},
+      {"role": "assistant", "content": "Standing desk user — good for posture!"},
+      {"role": "user", "content": "Actually, I switched back to a sitting desk."},
+      {"role": "assistant", "content": "Updated — you’re now using a sitting desk."}
+    ]
+  },
+  {
+    "conversation_id": "conv_048",
+    "turns": [
+      {"role": "user", "content": "My favorite movie is ‘Inception’. I watch it every year."},
+      {"role": "assistant", "content": "‘Inception’ annual rewatch — noted for movie night suggestions."},
+      {"role": "user", "content": "What’s my favorite movie?"},
+      {"role": "assistant", "content": "Your favorite movie is ‘Inception’."}
+    ]
+  },
+  {
+    "conversation_id": "conv_049",
+    "turns": [
+      {"role": "user", "content": "I’m doing intermittent fasting: 16:8 schedule."},
+      {"role": "assistant", "content": "16:8 intermittent fasting — noted for mealtime suggestions."},
+      {"role": "user", "content": "Actually, I switched to OMAD (one meal a day)."},
+      {"role": "assistant", "content": "Updated — you’re now on OMAD."}
+    ]
+  },
+  {
+    "conversation_id": "conv_050",
+    "turns": [
+      {"role": "user", "content": "My physical therapist is named Anna. She works at Flex Clinic."},
+      {"role": "assistant", "content": "Anna at Flex Clinic — noted for your recovery journey."},
+      {"role": "user", "content": "Where does my physical therapist work?"},
+      {"role": "assistant", "content": "Your physical therapist Anna works at Flex Clinic."}
+    ]
+  },
+  {
+    "conversation_id": "conv_051",
+    "turns": [
+      {"role": "user", "content": "I’m a fan of Taylor Swift."},
+      {"role": "assistant", "content": "Swiftie! Noted for music and news alerts."},
+      {"role": "user", "content": "What artist do I like?"},
+      {"role": "assistant", "content": "You’re a fan of Taylor Swift."}
+    ]
+  },
+  {
+    "conversation_id": "conv_052",
+    "turns": [
+      {"role": "user", "content": "I use Notion for work."},
+      {"role": "assistant", "content": "Notion user — organized!"},
+      {"role": "user", "content": "Switched to Obsidian for personal notes."},
+      {"role": "assistant", "content": "Updated — you now use Obsidian for personal notes."}
+    ]
+  },
+  {
+    "conversation_id": "conv_053",
+    "turns": [
+      {"role": "user", "content": "My running buddy is Sam. We meet at Riverside Park."},
+      {"role": "assistant", "content": "Sam, Riverside Park — got it for your running schedule."},
+      {"role": "user", "content": "Where do I meet Sam?"},
+      {"role": "assistant", "content": "You meet your running buddy Sam at Riverside Park."}
+    ]
+  },
+  {
+    "conversation_id": "conv_054",
+    "turns": [
+      {"role": "user", "content": "I’m taking a break from social media."},
+      {"role": "assistant", "content": "Digital detox — respect. I’ll avoid social media suggestions."},
+      {"role": "user", "content": "What’s my social media status?"},
+      {"role": "assistant", "content": "You’re currently taking a break from social media."}
+    ]
+  },
+  {
+    "conversation_id": "conv_055",
+    "turns": [
+      {"role": "user", "content": "I’m learning chess."},
+      {"role": "assistant", "content": "Chess learner — strategic move!"},
+      {"role": "user", "content": "Actually, I’m focusing on Go now."},
+      {"role": "assistant", "content": "Updated — you’re now learning Go."}
+    ]
+  },
+  {
+    "conversation_id": "conv_056",
+    "turns": [
+      {"role": "user", "content": "My favorite coffee shop is Brew & Co. It’s on Main Street."},
+      {"role": "assistant", "content": "Brew & Co on Main Street — noted for caffeine runs."},
+      {"role": "user", "content": "Where’s my go-to coffee spot?"},
+      {"role": "assistant", "content": "Your favorite coffee shop is Brew & Co on Main Street."}
+    ]
+  },
+  {
+    "conversation_id": "conv_057",
+    "turns": [
+      {"role": "user", "content": "I’m a data scientist."},
+      {"role": "assistant", "content": "Data scientist — got it."},
+      {"role": "user", "content": "Actually, I transitioned to ML engineering."},
+      {"role": "assistant", "content": "Updated — you’re now an ML engineer."}
+    ]
+  },
+  {
+    "conversation_id": "conv_058",
+    "turns": [
+      {"role": "user", "content": "I have tickets to see Coldplay in July."},
+      {"role": "assistant", "content": "Coldplay concert in July — exciting!"},
+      {"role": "user", "content": "What concert do I have tickets for?"},
+      {"role": "assistant", "content": "You have tickets to see Coldplay in July."}
+    ]
+  },
+  {
+    "conversation_id": "conv_059",
+    "turns": [
+      {"role": "user", "content": "I’m doing a digital declutter this month."},
+      {"role": "assistant", "content": "Digital declutter — good for focus. I’ll keep responses concise."},
+      {"role": "user", "content": "What’s my focus this month?"},
+      {"role": "assistant", "content": "You’re doing a digital declutter this month."}
+    ]
+  },
+  {
+    "conversation_id": "conv_060",
+    "turns": [
+      {"role": "user", "content": "My mentor’s name is Dr. Chen. She’s a professor at MIT."},
+      {"role": "assistant", "content": "Dr. Chen, MIT professor — noted for academic guidance."},
+      {"role": "user", "content": "Where does my mentor teach?"},
+      {"role": "assistant", "content": "Your mentor Dr. Chen teaches at MIT."}
+    ]
+  },
+  {
+    "conversation_id": "conv_061",
+    "turns": [
+      {"role": "user", "content": "I’m learning to play the guitar."},
+      {"role": "assistant", "content": "Rockstar in training! I’ll remember you’re learning guitar."},
+      {"role": "user", "content": "What instrument am I learning?"},
+      {"role": "assistant", "content": "You’re learning to play the guitar."}
+    ]
+  },
+  {
+    "conversation_id": "conv_062",
+    "turns": [
+      {"role": "user", "content": "I’m using a Fitbit."},
+      {"role": "assistant", "content": "Fitbit user — tracking those steps!"},
+      {"role": "user", "content": "Upgraded to an Apple Watch."},
+      {"role": "assistant", "content": "Fancy upgrade! Updated — you now use an Apple Watch."}
+    ]
+  },
+  {
+    "conversation_id": "conv_063",
+    "turns": [
+      {"role": "user", "content": "My book club meets on the first Friday of every month. We’re reading ‘The Midnight Library’."},
+      {"role": "assistant", "content": "Book club: 1st Fri monthly, reading ‘The Midnight Library’ — noted."},
+      {"role": "user", "content": "What are we reading in book club?"},
+      {"role": "assistant", "content": "Your book club is reading ‘The Midnight Library’."}
+    ]
+  },
+  {
+    "conversation_id": "conv_064",
+    "turns": [
+      {"role": "user", "content": "I’m a vegan."},
+      {"role": "assistant", "content": "Vegan lifestyle — noted for food and product suggestions."},
+      {"role": "user", "content": "Actually, I’m now vegetarian."},
+      {"role": "assistant", "content": "Updated — you’re now vegetarian."}
+    ]
+  },
+  {
+    "conversation_id": "conv_065",
+    "turns": [
+      {"role": "user", "content": "I’m saving for a new camera. My target is $2000."},
+      {"role": "assistant", "content": "$2000 camera fund — noted. I’ll help you track progress if you like."},
+      {"role": "user", "content": "What’s my savings goal?"},
+      {"role": "assistant", "content": "You’re saving $2000 for a new camera."}
+    ]
+  },
+  {
+    "conversation_id": "conv_066",
+    "turns": [
+      {"role": "user", "content": "My yoga mat is purple."},
+      {"role": "assistant", "content": "Purple yoga mat — got it for studio reminders."},
+      {"role": "user", "content": "Actually, I bought a blue one."},
+      {"role": "assistant", "content": "Updated — your yoga mat is now blue."}
+    ]
+  },
+  {
+    "conversation_id": "conv_067",
+    "turns": [
+      {"role": "user", "content": "My favorite park is Central Park. I jog there every weekend."},
+      {"role": "assistant", "content": "Central Park weekend jogger — noted for weather and route tips."},
+      {"role": "user", "content": "Where do I jog on weekends?"},
+      {"role": "assistant", "content": "You jog in Central Park on weekends."}
+    ]
+  },
+  {
+    "conversation_id": "conv_068",
+    "turns": [
+      {"role": "user", "content": "I’m learning web development."},
+      {"role": "assistant", "content": "Web dev learner — building the future!"},
+      {"role": "user", "content": "What am I learning?"},
+      {"role": "assistant", "content": "You’re learning web development."}
+    ]
+  },
+  {
+    "conversation_id": "conv_069",
+    "turns": [
+      {"role": "user", "content": "I’m using Duolingo for Spanish."},
+      {"role": "assistant", "content": "¡Olé! Duolingo for Spanish — daily streaks matter."},
+      {"role": "user", "content": "Switched to Babbel."},
+      {"role": "assistant", "content": "Updated — you’re now using Babbel for Spanish."}
+    ]
+  },
+  {
+    "conversation_id": "conv_070",
+    "turns": [
+      {"role": "user", "content": "My favorite season is autumn. I love the colors and crisp air."},
+      {"role": "assistant", "content": "Autumn lover — noted for seasonal recommendations."},
+      {"role": "user", "content": "What’s my favorite season?"},
+      {"role": "assistant", "content": "Your favorite season is autumn."}
+    ]
+  },
+  {
+    "conversation_id": "conv_071",
+    "turns": [
+      {"role": "user", "content": "I’m doing a 30-day yoga challenge."},
+      {"role": "assistant", "content": "30-day yoga challenge — namaste and good luck!"},
+      {"role": "user", "content": "Actually, I switched to a meditation challenge."},
+      {"role": "assistant", "content": "Updated — you’re now doing a 30-day meditation challenge."}
+    ]
+  },
+  {
+    "conversation_id": "conv_072",
+    "turns": [
+      {"role": "user", "content": "My favorite holiday is Christmas. I host dinner every year."},
+      {"role": "assistant", "content": "Christmas host — noted for festive planning!"},
+      {"role": "user", "content": "What holiday do I host?"},
+      {"role": "assistant", "content": "You host dinner for Christmas every year."}
+    ]
+  },
+  {
+    "conversation_id": "conv_073",
+    "turns": [
+      {"role": "user", "content": "I’m learning about blockchain."},
+      {"role": "assistant", "content": "Blockchain enthusiast — noted for tech updates."},
+      {"role": "user", "content": "Actually, I’m diving into AI ethics now."},
+      {"role": "assistant", "content": "Important pivot! Updated — you’re now studying AI ethics."}
+    ]
+  },
+  {
+    "conversation_id": "conv_074",
+    "turns": [
+      {"role": "user", "content": "My favorite ice cream flavor is mint chocolate chip."},
+      {"role": "assistant", "content": "Mint chocolate chip — classic choice!"},
+      {"role": "user", "content": "What’s my favorite ice cream?"},
+      {"role": "assistant", "content": "Your favorite ice cream flavor is mint chocolate chip."}
+    ]
+  },
+  {
+    "conversation_id": "conv_075",
+    "turns": [
+      {"role": "user", "content": "I’m using a mechanical keyboard."},
+      {"role": "assistant", "content": "Mechanical keyboard user — clickity-clack!"},
+      {"role": "user", "content": "Switched to a silent membrane keyboard."},
+      {"role": "assistant", "content": "Quiet mode activated! Updated your keyboard preference."}
+    ]
+  },
+  {
+    "conversation_id": "conv_076",
+    "turns": [
+      {"role": "user", "content": "My favorite type of tea is green tea. I drink it every morning."},
+      {"role": "assistant", "content": "Morning green tea ritual — noted for calm starts."},
+      {"role": "user", "content": "What tea do I drink in the morning?"},
+      {"role": "assistant", "content": "You drink green tea every morning."}
+    ]
+  },
+  {
+    "conversation_id": "conv_077",
+    "turns": [
+      {"role": "user", "content": "I’m training for a 5K."},
+      {"role": "assistant", "content": "5K trainee — you’ve got this!"},
+      {"role": "user", "content": "Finished the 5K. Now training for a 10K."},
+      {"role": "assistant", "content": "Level up! Updated — you’re now training for a 10K."}
+    ]
+  },
+  {
+    "conversation_id": "conv_078",
+    "turns": [
+      {"role": "user", "content": "My favorite museum is the Met. I go there every summer."},
+      {"role": "assistant", "content": "The Met in summer — cultured! Noted."},
+      {"role": "user", "content": "Where’s my favorite museum?"},
+      {"role": "assistant", "content": "Your favorite museum is the Met."}
+    ]
+  },
+  {
+    "conversation_id": "conv_079",
+    "turns": [
+      {"role": "user", "content": "I’m learning calligraphy."},
+      {"role": "assistant", "content": "Calligraphy artist — beautiful hobby!"},
+      {"role": "user", "content": "Actually, I’m trying pottery now."},
+      {"role": "assistant", "content": "Hands in the clay! Updated — you’re now learning pottery."}
+    ]
+  },
+  {
+    "conversation_id": "conv_080",
+    "turns": [
+      {"role": "user", "content": "I’m a member of the local library."},
+      {"role": "assistant", "content": "Library member — knowledge seeker!"},
+      {"role": "user", "content": "What’s my membership?"},
+      {"role": "assistant", "content": "You’re a member of the local library."}
+    ]
+  },
+  {
+    "conversation_id": "conv_081",
+    "turns": [
+      {"role": "user", "content": "I’m doing a no-sugar challenge for 30 days."},
+      {"role": "assistant", "content": "30-day no-sugar challenge — willpower mode activated!"},
+      {"role": "user", "content": "Finished it! Now doing a no-alcohol month."},
+      {"role": "assistant", "content": "New challenge accepted! Updated — you’re now doing a no-alcohol month."}
+    ]
+  },
+  {
+    "conversation_id": "conv_082",
+    "turns": [
+      {"role": "user", "content": "My favorite beach is Santa Monica. I vacation there every year."},
+      {"role": "assistant", "content": "Santa Monica annual vacation — sun and sand noted."},
+      {"role": "user", "content": "Where do I vacation every year?"},
+      {"role": "assistant", "content": "You vacation at Santa Monica beach every year."}
+    ]
+  },
+  {
+    "conversation_id": "conv_083",
+    "turns": [
+      {"role": "user", "content": "I’m learning to code in Python."},
+      {"role": "assistant", "content": "Python coder — great foundation!"},
+      {"role": "user", "content": "Actually, I’m building projects in JavaScript now."},
+      {"role": "assistant", "content": "Frontend shift! Updated — you’re now building with JavaScript."}
+    ]
+  },
+  {
+    "conversation_id": "conv_084",
+    "turns": [
+      {"role": "user", "content": "I’m a history buff."},
+      {"role": "assistant", "content": "History enthusiast — noted for deep dives."},
+      {"role": "user", "content": "What am I interested in?"},
+      {"role": "assistant", "content": "You’re a history buff."}
+    ]
+  },
+  {
+    "conversation_id": "conv_085",
+    "turns": [
+      {"role": "user", "content": "I’m using a paper planner."},
+      {"role": "assistant", "content": "Analog planner user — tactile and focused!"},
+      {"role": "user", "content": "Switched to Google Calendar."},
+      {"role": "assistant", "content": "Digital upgrade! Updated — you now use Google Calendar."}
+    ]
+  },
+  {
+    "conversation_id": "conv_086",
+    "turns": [
+      {"role": "user", "content": "My favorite flower is the sunflower. I grow them in my garden."},
+      {"role": "assistant", "content": "Sunflower gardener — bright and cheerful!"},
+      {"role": "user", "content": "What flower do I grow?"},
+      {"role": "assistant", "content": "You grow sunflowers in your garden."}
+    ]
+  },
+  {
+    "conversation_id": "conv_087",
+    "turns": [
+      {"role": "user", "content": "I’m learning graphic design."},
+      {"role": "assistant", "content": "Graphic designer in the making — creative!"},
+      {"role": "user", "content": "Actually, I’m focusing on UX design now."},
+      {"role": "assistant", "content": "User-centered pivot! Updated — you’re now learning UX design."}
+    ]
+  },
+  {
+    "conversation_id": "conv_088",
+    "turns": [
+      {"role": "user", "content": "I’m a coffee drinker."},
+      {"role": "assistant", "content": "Coffee enthusiast — noted for brew tips."},
+      {"role": "user", "content": "Actually, I switched to tea."},
+      {"role": "assistant", "content": "Tea time! Updated — you now prefer tea."}
+    ]
+  },
+  {
+    "conversation_id": "conv_089",
+    "turns": [
+      {"role": "user", "content": "My favorite board game is Catan. I play it every Friday night."},
+      {"role": "assistant", "content": "Catan on Friday nights — strategic fun!"},
+      {"role": "user", "content": "What game do I play on Fridays?"},
+      {"role": "assistant", "content": "You play Catan every Friday night."}
+    ]
+  },
+  {
+    "conversation_id": "conv_090",
+    "turns": [
+      {"role": "user", "content": "I’m learning about personal finance."},
+      {"role": "assistant", "content": "Finance learner — smart move!"},
+      {"role": "user", "content": "What topic am I studying?"},
+      {"role": "assistant", "content": "You’re learning about personal finance."}
+    ]
+  },
+  {
+    "conversation_id": "conv_091",
+    "turns": [
+      {"role": "user", "content": "I’m using a standing desk converter."},
+      {"role": "assistant", "content": "Standing desk converter — ergonomic choice!"},
+      {"role": "user", "content": "Actually, I got a full standing desk."},
+      {"role": "assistant", "content": "Upgrade complete! Updated — you now have a full standing desk."}
+    ]
+  },
+  {
+    "conversation_id": "conv_092",
+    "turns": [
+      {"role": "user", "content": "My favorite podcast is ‘Serial’. I binge it every winter."},
+      {"role": "assistant", "content": "‘Serial’ winter binge — true crime cozy!"},
+      {"role": "user", "content": "What’s my favorite podcast?"},
+      {"role": "assistant", "content": "Your favorite podcast is ‘Serial’."}
+    ]
+  },
+  {
+    "conversation_id": "conv_093",
+    "turns": [
+      {"role": "user", "content": "I’m learning to cook Thai food."},
+      {"role": "assistant", "content": "Thai cuisine chef — spicy and delicious journey ahead!"},
+      {"role": "user", "content": "Actually, I’m mastering Italian now."},
+      {"role": "assistant", "content": "Pasta perfection! Updated — you’re now learning Italian cooking."}
+    ]
+  },
+  {
+    "conversation_id": "conv_094",
+    "turns": [
+      {"role": "user", "content": "I’m a night owl."},
+      {"role": "assistant", "content": "Night owl — got it. I’ll avoid early morning chirpiness."},
+      {"role": "user", "content": "What’s my sleep schedule?"},
+      {"role": "assistant", "content": "You’re a night owl."}
+    ]
+  },
+  {
+    "conversation_id": "conv_095",
+    "turns": [
+      {"role": "user", "content": "I’m using Todoist for tasks."},
+      {"role": "assistant", "content": "Todoist user — organized and productive!"},
+      {"role": "user", "content": "Switched to TickTick."},
+      {"role": "assistant", "content": "Updated — you now use TickTick for tasks."}
+    ]
+  },
+  {
+    "conversation_id": "conv_096",
+    "turns": [
+      {"role": "user", "content": "My favorite hiking trail is Eagle Ridge. I go every spring."},
+      {"role": "assistant", "content": "Eagle Ridge in spring — nature lover noted."},
+      {"role": "user", "content": "Where do I hike in spring?"},
+      {"role": "assistant", "content": "You hike the Eagle Ridge trail every spring."}
+    ]
+  },
+  {
+    "conversation_id": "conv_097",
+    "turns": [
+      {"role": "user", "content": "I’m learning to knit."},
+      {"role": "assistant", "content": "Knitting enthusiast — cozy creations ahead!"},
+      {"role": "user", "content": "Actually, I’m crocheting now."},
+      {"role": "assistant", "content": "Yarn craft switch! Updated — you’re now learning to crochet."}
+    ]
+  },
+  {
+    "conversation_id": "conv_098",
+    "turns": [
+      {"role": "user", "content": "I’m a Marvel fan."},
+      {"role": "assistant", "content": "Marvel universe fan — assemble!"},
+      {"role": "user", "content": "What movies do I like?"},
+      {"role": "assistant", "content": "You’re a fan of Marvel movies."}
+    ]
+  },
+  {
+    "conversation_id": "conv_099",
+    "turns": [
+      {"role": "user", "content": "I’m using a Kindle."},
+      {"role": "assistant", "content": "Kindle reader — library in your pocket!"},
+      {"role": "user", "content": "Actually, I prefer physical books now."},
+      {"role": "assistant", "content": "Back to paper! Updated — you now prefer physical books."}
+    ]
+  },
+  {
+    "conversation_id": "conv_100",
+    "turns": [
+      {"role": "user", "content": "My favorite type of music is jazz. I listen to it while working."},
+      {"role": "assistant", "content": "Jazz for work sessions — smooth productivity!"},
+      {"role": "user", "content": "What music do I listen to while working?"},
+      {"role": "assistant", "content": "You listen to jazz while working."}
+    ]
+  }
+]
